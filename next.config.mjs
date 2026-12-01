@@ -6,6 +6,13 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  async rewrites() {
+    return [
+      { source: '/play', destination: '/play/index.html' },
+      { source: '/time-capsule', destination: '/time-capsule/index.html' },
+      { source: '/together', destination: '/together/index.html' },
+    ]
+  },
   async headers() {
     return [
       {
