@@ -1,0 +1,9 @@
+MIMO EMAIL CAPSULE DEPLOYMENT
+1. Deploy this repo's frontend/ directory to Vercel (root vercel.json already points to it).
+2. Deploy backend/ as a persistent Node.js service; run npm install and npm start there.
+3. Provision PostgreSQL and set DATABASE_URL in backend environment.
+4. Set RESEND_API_KEY and MIMO_FROM_EMAIL (verified sender domain) in backend environment.
+5. Set PUBLIC_SITE_URL=https://your-vercel-domain and FRONTEND_ORIGIN=https://your-vercel-domain.
+6. Set window.MIMO_BACKEND_URL in frontend/config.js to the backend HTTPS URL.
+7. Test: schedule a capsule for a few minutes later, verify the email, and check delivery.
+Do not expect Vercel alone to deliver scheduled emails. The backend must stay running.

@@ -1,0 +1,1 @@
+This is the Vercel static output directory. For best results deploy the WHOLE project with its root vercel.json. The WebRTC backend must be deployed separately; see ../README.md.
